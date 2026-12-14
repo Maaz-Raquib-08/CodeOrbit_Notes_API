@@ -1,0 +1,19 @@
+{
+  "name": "codeorbit-notes-api",
+  "version": "1.0.0",
+  "description": "A beginner-friendly Notes Management REST API built with Node.js and Express for CodeOrbit Tech Task 1.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["nodejs", "express", "rest-api", "notes", "codeorbit"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
